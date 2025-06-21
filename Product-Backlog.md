@@ -2,7 +2,7 @@ In order to keep our Issue list clean and concise, we will track feature request
 
 # 🏆 Feature Requests
 
-| Issue      | Priority      |
-| ------------- | ------------- |
-| Cell 1, Row 1 | Cell 2, Row 1 |
-| Cell 1, Row 2 | Cell 1, Row 2 |
+| Issue      | Priority      |   Status    |
+| :------------- | :------------- | :------: |
+| [How to limit my DevOps project as per Workspace?](https://github.com/microsoft/azure-devops-mcp/issues/83) | Low | New |
+
