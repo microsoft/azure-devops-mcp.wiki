@@ -1,4 +1,4 @@
-In order to keep our Issue list clean and concise, we will track feature requests that will not be completed in the immediate future on this wiki page.
+To keep our issue list clean and focused, we’ll track feature requests that are not planned for immediate implementation on this dedicated wiki page.
 
 # 🏆 Feature Requests
 
