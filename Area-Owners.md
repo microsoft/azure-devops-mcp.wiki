@@ -13,6 +13,9 @@
 ### 📁 Repos
   - nikolapeja6
 
+### 🚀 Pipelines
+  - nikolapeja6
+
 ### 🧪 Test Plans
   - skmanoj 
 
