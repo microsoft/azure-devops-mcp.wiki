@@ -10,13 +10,13 @@
 ### 📅 Work Items
   - danhellem
 
-### 📅 Repos
+### 📁 Repos
   - nikolapeja6
 
 ### 🧪 Test Plans
   - skmanoj 
 
-### Search
+### 🔎 Search
   - skmanoj 
 
 
