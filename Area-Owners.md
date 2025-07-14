@@ -14,7 +14,7 @@
   - nikolapeja6
 
 ### 🚀 Pipelines
-  - mkonjikovac12
+  - mkonjikovac
 
 ### 🧪 Test Plans
   - skmanoj
