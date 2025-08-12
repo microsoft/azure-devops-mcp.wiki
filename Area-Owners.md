@@ -20,7 +20,8 @@
   - skmanoj
 
 ### 📄 Wiki
- - skmanoj
+  - danhellem
+  - polatengin 
 
 ### 🔎 Search
   - skmanoj 
