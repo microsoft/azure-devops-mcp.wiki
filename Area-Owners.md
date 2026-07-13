@@ -1,11 +1,12 @@
 ### 🏪 General 
   - danhellem
+  - skmanoj
   - Novaes
 
 ### 🏗️ Infrastructure
   - Novaes
   - aaudzei
-  - kboom 
+
 
 ### 📅 Work Items
   - danhellem
@@ -15,10 +16,9 @@
   - danhellem
 
 ### 🚀 Pipelines
-  - mkonjikovac
+  - skmanoj
 
 ### 🧪 Test Plans
-  - ShriHumrudha
   - skmanoj
 
 ### 📄 Wiki
@@ -26,7 +26,6 @@
   - polatengin 
 
 ### 🔎 Search
-  - ShriHumrudha
   - skmanoj
 
 
